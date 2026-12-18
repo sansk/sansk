@@ -3,8 +3,10 @@
 
 ## I am SK
 
-I am Full-Stacker - A Javascript Enthusiast and a Pythonista
+I am Full-Stacker - A Javascript Enthusiast and a Pythonista.
 
+On the Road - Exploring and Building AI Agents.
+<!--
 ## About ME 😉
 
 - 👩‍💻 An **Introverted Person** trying to be an Extrovert.
@@ -21,7 +23,7 @@ I am Full-Stacker - A Javascript Enthusiast and a Pythonista
 - 🖥 I want to dig in to the cyber seurity world!.
 ***
 
-## My Latest Blog Posts 👇 
+## My Latest Blog Posts 👇   -->
 <!-- BLOG-POST-LIST:START -->
 <!-- BLOG-POST-LIST:END -->
 <!--
@@ -91,7 +93,7 @@ and a lot more related tools & packages...
 -->
 
 <!-- BLOG-POST-LIST:START -->
-
+<!--
 <table>
     <tr>
         <td><a
@@ -127,10 +129,11 @@ and a lot more related tools & packages...
                 href="https://blog.theintrovertcoder.in/essential-string-methods-in-javascript-trimming-searching-combining-text-and-many-more">Essential
                 String Methods in Javascript: Trimming, Searching, Combining Text and Many more</a> | Jul 18, 2025 </td>
     </tr>
-</table> 
+</table>  -->
 <!-- BLOG-POST-LIST:END -->
 
 <!-- SHOWCASE-START -->
+<!--
 ## 🌟 Featured Projects
 
 <div style="display: flex; flex-wrap: wrap; justify-content: left; gap: 4px">
@@ -155,7 +158,7 @@ and a lot more related tools & packages...
 
 
 ---
-*Updated on December 17, 2026*
+*Updated on December 17, 2026* -->
 
 <!-- SHOWCASE-END -->
 
@@ -167,10 +170,11 @@ and a lot more related tools & packages...
 [![CodePen](https://img.shields.io/badge/Codepen-000000?style=for-the-badge&logo=codepen&logoColor=white)](https://codepen.io/skay)
 [![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sansk)
 [![Stack Overflow](https://img.shields.io/badge/-Stackoverflow-FE7A16?style=for-the-badge&logo=stack-overflow&logoColor=white)](https://stackoverflow.com/users/4967564/skay)
+<!-- 
 [![Dribbble](https://img.shields.io/badge/Dribbble-EA4C89?style=for-the-badge&logo=dribbble&logoColor=white)](https://dribbble.com/iamsangyk)
 [![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sangeetha-kumarasamy/)
-
-***
+-->
+*** 
 <!--
 ### Interesting Articles from my daily.dev Feed
 -->
